@@ -1,0 +1,10 @@
+﻿MIN_ARI,MAX_SPAT_RATIO,n_lolos,pilihan_sem_gain,pilihan_topic_gain
+0.7,0.5,14,spatio_temporal K=12 m=6,spatio_temporal K=12 m=10
+0.7,0.6,18,spatio_temporal K=12 m=6,spatio_temporal_consecutive K=12 m=6
+0.7,0.65,18,spatio_temporal K=12 m=6,spatio_temporal_consecutive K=12 m=6
+0.75,0.5,5,spatio_temporal K=5 m=6,spatio_temporal_consecutive K=12 m=10
+0.75,0.6,9,spatio_temporal_consecutive K=12 m=6,spatio_temporal_consecutive K=12 m=6
+0.75,0.65,9,spatio_temporal_consecutive K=12 m=6,spatio_temporal_consecutive K=12 m=6
+0.8,0.5,3,spatio_temporal K=5 m=6,spatio_temporal_consecutive K=12 m=10
+0.8,0.6,6,spatio_temporal_consecutive K=12 m=6,spatio_temporal_consecutive K=12 m=6
+0.8,0.65,6,spatio_temporal_consecutive K=12 m=6,spatio_temporal_consecutive K=12 m=6
