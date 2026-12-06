@@ -2,7 +2,9 @@
 
 Code and node-level data for the article
 
-> I. A. Lestari and H. Al-Habib, "Mapping Urban-Village Complaint Communities in Surabaya Using IndoBERT Embeddings and a Spatio-Temporally Constrained Graph," *Journal of Mathematics and Scientific Computing with Applications* (under review), 2026.
+> I. A. Lestari and H. Al-Habib, "Mapping Urban-Village Complaint Communities in Surabaya Using IndoBERT Embeddings and a Spatio-Temporally Constrained Graph," Journal of Mathematics and Scientific Computing with Applications (under review), 2026.
+
+Archived release (v1.0): Zenodo, https://doi.org/10.5281/zenodo.24891807
 
 The study groups 459 urban-village-year nodes (153 urban villages × 2023–2025), built from 33,880 tickets of the Surabaya City Mediacenter complaint channel, into communities. Geography and time decide which pairs of nodes may be linked; IndoBERT similarity decides how strongly they are linked; Louvain finds the communities. The communities are then compared with baselines, ablations, a random Voronoi null, permutation tests, a bootstrap, and a manual audit of the topic labels.
 
